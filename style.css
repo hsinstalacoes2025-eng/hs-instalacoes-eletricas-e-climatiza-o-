@@ -1,0 +1,6 @@
+body{background:#0b0b0b;color:#fff;font-family:Arial,sans-serif;margin:0}
+header{padding:20px;text-align:center}
+.hero{padding:80px 20px;text-align:center}
+.btn,.emergencia{display:inline-block;padding:12px 20px;text-decoration:none;border-radius:8px}
+.btn{background:#ffd000;color:#000}
+.emergencia{background:#c00;color:#fff}
